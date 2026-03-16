@@ -1,5 +1,11 @@
 # DriveTrack - แอปบันทึกการใช้รถ
 
+## Download
+**android (แนะนำ)**
+- [📦 ดาวน์โหลด DriveTrack.apk ](https://github.com/Panuwat-ta/drivetrack/releases/download/v1.0.0.0/app-release.apk)
+
+**หรือดาวน์โหลดจาก [Releases](https://github.com/Panuwat-ta/drivetrack/releases/tag/v1.0.0.0)**
+
 ## ข้อมูลโปรเจค
 - **ชื่อโจทย์:** แอปบันทึกการใช้รถ (โจทย์ที่ 12)
 - **ชื่อผู้จัดทำ:** ภานุวัฒน์ ต๋าคำ
@@ -80,6 +86,7 @@ vehicle_types (1) ----< (M) trip_records
 - `sqflite: ^2.3.3+1` - Local database
 - `path: ^1.9.0` - Path utilities
 - `intl: ^0.19.0` - Date formatting
+- `flutter_launcher_icons: ^0.13.1` - App icon management
 
 ### Dev Dependencies
 - `flutter_lints: ^6.0.0` - Code linting
@@ -115,7 +122,7 @@ lib/
 
 1. **Clone repository**
    ```bash
-   git clone [repository-url]
+   git clone git@github.com:Panuwat-ta/drivetrack.git
    cd drivetrack
    ```
 
