@@ -81,8 +81,8 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
       return Scaffold(
         appBar: AppBar(
           title: const Text('รายละเอียดการเดินทาง'),
-          backgroundColor: Colors.blue[600],
-          foregroundColor: Colors.white,
+          backgroundColor: Theme.of(context).colorScheme.primary,
+          foregroundColor: Theme.of(context).colorScheme.onPrimary,
         ),
         body: const Center(child: CircularProgressIndicator()),
       );
@@ -92,8 +92,8 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
       return Scaffold(
         appBar: AppBar(
           title: const Text('รายละเอียดการเดินทาง'),
-          backgroundColor: Colors.blue[600],
-          foregroundColor: Colors.white,
+          backgroundColor: Theme.of(context).colorScheme.primary,
+          foregroundColor: Theme.of(context).colorScheme.onPrimary,
         ),
         body: const Center(child: Text('ไม่พบข้อมูลการเดินทาง')),
       );
@@ -108,8 +108,8 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
         return Scaffold(
           appBar: AppBar(
             title: const Text('รายละเอียดการเดินทาง'),
-            backgroundColor: Colors.blue[600],
-            foregroundColor: Colors.white,
+            backgroundColor: Theme.of(context).colorScheme.primary,
+            foregroundColor: Theme.of(context).colorScheme.onPrimary,
             actions: [
               IconButton(
                 icon: const Icon(Icons.edit),
@@ -146,7 +146,9 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
                           children: [
                             CircleAvatar(
                               radius: 30,
-                              backgroundColor: Colors.blue[100],
+                              backgroundColor: Theme.of(
+                                context,
+                              ).colorScheme.primaryContainer,
                               child: Text(
                                 vehicleType?.icon ?? '🚗',
                                 style: const TextStyle(fontSize: 32),
@@ -169,7 +171,9 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
                                     vehicleType?.name ?? 'ไม่ระบุ',
                                     style: TextStyle(
                                       fontSize: 16,
-                                      color: Colors.grey[600],
+                                      color: Theme.of(
+                                        context,
+                                      ).colorScheme.onSurfaceVariant,
                                     ),
                                   ),
                                 ],
@@ -232,7 +236,12 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
                         children: [
                           Row(
                             children: [
-                              Icon(Icons.note, color: Colors.grey[600]),
+                              Icon(
+                                Icons.note,
+                                color: Theme.of(
+                                  context,
+                                ).colorScheme.onSurfaceVariant,
+                              ),
                               const SizedBox(width: 8),
                               const Text(
                                 'หมายเหตุ',
@@ -265,7 +274,12 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
                       children: [
                         Row(
                           children: [
-                            Icon(Icons.info_outline, color: Colors.grey[600]),
+                            Icon(
+                              Icons.info_outline,
+                              color: Theme.of(
+                                context,
+                              ).colorScheme.onSurfaceVariant,
+                            ),
                             const SizedBox(width: 8),
                             const Text(
                               'ข้อมูลเพิ่มเติม',
@@ -281,7 +295,9 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
                           'บันทึกเมื่อ: ${DateFormat('dd/MM/yyyy HH:mm').format(_trip!.createdAt)}',
                           style: TextStyle(
                             fontSize: 12,
-                            color: Colors.grey[600],
+                            color: Theme.of(
+                              context,
+                            ).colorScheme.onSurfaceVariant,
                           ),
                         ),
                       ],
@@ -314,7 +330,10 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
                 const SizedBox(width: 8),
                 Text(
                   title,
-                  style: TextStyle(fontSize: 12, color: Colors.grey[600]),
+                  style: TextStyle(
+                    fontSize: 12,
+                    color: Theme.of(context).colorScheme.onSurfaceVariant,
+                  ),
                 ),
               ],
             ),

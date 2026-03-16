@@ -135,8 +135,8 @@ class _AddEditTripScreenState extends State<AddEditTripScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(isEditing ? 'แก้ไขการเดินทาง' : 'เพิ่มการเดินทาง'),
-        backgroundColor: Colors.blue[600],
-        foregroundColor: Colors.white,
+        backgroundColor: Theme.of(context).colorScheme.primary,
+        foregroundColor: Theme.of(context).colorScheme.onPrimary,
         actions: [
           if (_isLoading)
             const Center(
@@ -308,8 +308,12 @@ class _AddEditTripScreenState extends State<AddEditTripScreen> {
                       child: ElevatedButton(
                         onPressed: _isLoading ? null : _saveTrip,
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: Colors.blue[600],
-                          foregroundColor: Colors.white,
+                          backgroundColor: Theme.of(
+                            context,
+                          ).colorScheme.primary,
+                          foregroundColor: Theme.of(
+                            context,
+                          ).colorScheme.onPrimary,
                           padding: const EdgeInsets.symmetric(vertical: 16),
                         ),
                         child: _isLoading

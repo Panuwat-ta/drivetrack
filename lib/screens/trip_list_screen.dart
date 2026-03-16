@@ -34,8 +34,8 @@ class _TripListScreenState extends State<TripListScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('รายการการเดินทาง'),
-        backgroundColor: Colors.blue[600],
-        foregroundColor: Colors.white,
+        backgroundColor: Theme.of(context).colorScheme.primary,
+        foregroundColor: Theme.of(context).colorScheme.onPrimary,
         actions: [
           IconButton(
             icon: const Icon(Icons.add),
@@ -53,7 +53,7 @@ class _TripListScreenState extends State<TripListScreen> {
           // Search and Filter Section
           Container(
             padding: const EdgeInsets.all(16.0),
-            color: Colors.grey[100],
+            color: Theme.of(context).colorScheme.surface,
             child: Column(
               children: [
                 // Search Bar
@@ -75,7 +75,7 @@ class _TripListScreenState extends State<TripListScreen> {
                       borderRadius: BorderRadius.circular(8),
                     ),
                     filled: true,
-                    fillColor: Colors.white,
+                    fillColor: Theme.of(context).colorScheme.surface,
                   ),
                 ),
                 const SizedBox(height: 12),
@@ -146,14 +146,16 @@ class _TripListScreenState extends State<TripListScreen> {
                         Icon(
                           Icons.directions_car_outlined,
                           size: 64,
-                          color: Colors.grey[400],
+                          color: Theme.of(context).colorScheme.outline,
                         ),
                         const SizedBox(height: 16),
                         Text(
                           'ยังไม่มีข้อมูลการเดินทาง',
                           style: TextStyle(
                             fontSize: 16,
-                            color: Colors.grey[600],
+                            color: Theme.of(
+                              context,
+                            ).colorScheme.onSurfaceVariant,
                           ),
                         ),
                         const SizedBox(height: 8),
@@ -186,8 +188,11 @@ class _TripListScreenState extends State<TripListScreen> {
                       background: Container(
                         alignment: Alignment.centerRight,
                         padding: const EdgeInsets.only(right: 20),
-                        color: Colors.red,
-                        child: const Icon(Icons.delete, color: Colors.white),
+                        color: Theme.of(context).colorScheme.error,
+                        child: Icon(
+                          Icons.delete,
+                          color: Theme.of(context).colorScheme.onError,
+                        ),
                       ),
                       confirmDismiss: (direction) async {
                         return await showDialog(
@@ -227,7 +232,9 @@ class _TripListScreenState extends State<TripListScreen> {
                         margin: const EdgeInsets.only(bottom: 12),
                         child: ListTile(
                           leading: CircleAvatar(
-                            backgroundColor: Colors.blue[100],
+                            backgroundColor: Theme.of(
+                              context,
+                            ).colorScheme.primaryContainer,
                             child: Text(
                               vehicleType?.icon ?? '🚗',
                               style: const TextStyle(fontSize: 20),
